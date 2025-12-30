@@ -1,0 +1,10 @@
+main {
+  width: 100%;
+  min-height: 100%;
+}
+
+.advent-list-item {
+  list-style: none;
+  margin: 1rem;
+  display: inline-block;
+}

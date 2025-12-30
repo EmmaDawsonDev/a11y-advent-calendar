@@ -1,0 +1,7 @@
+<dialog #dialog (close)="onCloseDialog()">
+  <h2>{{ article()?.title }}</h2>
+  <p>{{ article()?.teaser }}</p>
+  <p>By: {{ article()?.author }}</p>
+  <a href="{{ article()?.url }}" target="_blank" rel="noopener">Read more</a>
+  <button (click)="onCloseDialog()">Close</button>
+</dialog>

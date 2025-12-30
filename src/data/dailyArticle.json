@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "title": "Day 1",
+    "teaser": "Introduction to Accessibility",
+    "author": "Emma Dawson",
+    "url": "https://example.com/day1"
+  },
+  {
+    "id": 2,
+    "title": "Day 2",
+    "teaser": "Understanding ARIA Roles",
+    "author": "John Smith",
+    "url": "https://example.com/day2"
+  },
+  {
+    "id": 3,
+    "title": "Day 3",
+    "teaser": "Keyboard Navigation Best Practices",
+    "author": "Alice Johnson",
+    "url": "https://example.com/day3"
+  },
+  {
+    "id": 4,
+    "title": "Day 4",
+    "teaser": "Color Contrast and Visual Design",
+    "author": "Sarah Martinez",
+    "url": "https://example.com/day4"
+  },
+  {
+    "id": 5,
+    "title": "Day 5",
+    "teaser": "Screen Reader Compatibility",
+    "author": "Michael Chen",
+    "url": "https://example.com/day5"
+  },
+  {
+    "id": 6,
+    "title": "Day 6",
+    "teaser": "Semantic HTML Elements",
+    "author": "Emma Dawson",
+    "url": "https://example.com/day6"
+  },
+  {
+    "id": 7,
+    "title": "Day 7",
+    "teaser": "Focus Management Techniques",
+    "author": "David Lee",
+    "url": "https://example.com/day7"
+  },
+  {
+    "id": 8,
+    "title": "Day 8",
+    "teaser": "Accessible Forms and Labels",
+    "author": "Jessica Brown",
+    "url": "https://example.com/day8"
+  },
+  {
+    "id": 9,
+    "title": "Day 9",
+    "teaser": "Skip Navigation Links",
+    "author": "John Smith",
+    "url": "https://example.com/day9"
+  },
+  {
+    "id": 10,
+    "title": "Day 10",
+    "teaser": "Alt Text for Images",
+    "author": "Alice Johnson",
+    "url": "https://example.com/day10"
+  },
+  {
+    "id": 11,
+    "title": "Day 11",
+    "teaser": "Responsive Design for Accessibility",
+    "author": "Sarah Martinez",
+    "url": "https://example.com/day11"
+  },
+  {
+    "id": 12,
+    "title": "Day 12",
+    "teaser": "WCAG 2.1 Guidelines Overview",
+    "author": "Michael Chen",
+    "url": "https://example.com/day12"
+  },
+  {
+    "id": 13,
+    "title": "Day 13",
+    "teaser": "Accessible Tables and Data",
+    "author": "Emma Dawson",
+    "url": "https://example.com/day13"
+  },
+  {
+    "id": 14,
+    "title": "Day 14",
+    "teaser": "Error Handling and Messages",
+    "author": "David Lee",
+    "url": "https://example.com/day14"
+  },
+  {
+    "id": 15,
+    "title": "Day 15",
+    "teaser": "Video Captions and Transcripts",
+    "author": "Jessica Brown",
+    "url": "https://example.com/day15"
+  },
+  {
+    "id": 16,
+    "title": "Day 16",
+    "teaser": "Touch Target Sizes",
+    "author": "John Smith",
+    "url": "https://example.com/day16"
+  },
+  {
+    "id": 17,
+    "title": "Day 17",
+    "teaser": "Modal Dialogs Accessibility",
+    "author": "Alice Johnson",
+    "url": "https://example.com/day17"
+  },
+  {
+    "id": 18,
+    "title": "Day 18",
+    "teaser": "Accessible Icons and Buttons",
+    "author": "Sarah Martinez",
+    "url": "https://example.com/day18"
+  },
+  {
+    "id": 19,
+    "title": "Day 19",
+    "teaser": "Testing with Assistive Technology",
+    "author": "Michael Chen",
+    "url": "https://example.com/day19"
+  },
+  {
+    "id": 20,
+    "title": "Day 20",
+    "teaser": "Accessible Navigation Menus",
+    "author": "Emma Dawson",
+    "url": "https://example.com/day20"
+  },
+  {
+    "id": 21,
+    "title": "Day 21",
+    "teaser": "Animation and Motion Preferences",
+    "author": "David Lee",
+    "url": "https://example.com/day21"
+  },
+  {
+    "id": 22,
+    "title": "Day 22",
+    "teaser": "Accessible Carousels and Sliders",
+    "author": "Jessica Brown",
+    "url": "https://example.com/day22"
+  },
+  {
+    "id": 23,
+    "title": "Day 23",
+    "teaser": "Document Structure and Headings",
+    "author": "John Smith",
+    "url": "https://example.com/day23"
+  },
+  {
+    "id": 24,
+    "title": "Day 24",
+    "teaser": "Building an Inclusive Web for All",
+    "author": "Alice Johnson",
+    "url": "https://example.com/day24"
+  }
+]
